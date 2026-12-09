@@ -1,0 +1,2 @@
+# Herramienta de despliegue; no se necesita para simular ni para pruebas unitarias.
+mpremote==1.29.0
